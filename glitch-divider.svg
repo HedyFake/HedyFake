@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 40" width="1200" height="40" role="img" aria-label="pemisah" font-family="'JetBrains Mono','Fira Code','Cascadia Code','SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono','Courier New',monospace">
+<defs>
+<filter id="glow" x="-30%" y="-60%" width="160%" height="220%">
+  <feGaussianBlur stdDeviation="5" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="softglow" x="-30%" y="-60%" width="160%" height="220%">
+  <feGaussianBlur stdDeviation="2.2" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+  <rect width="4" height="1.3" fill="#000" opacity=".33"/>
+</pattern>
+
+<linearGradient id="dl" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#00F5FF" stop-opacity="0"/><stop offset=".2" stop-color="#00F5FF"/><stop offset=".5" stop-color="#7C3CFF"/><stop offset=".8" stop-color="#FF4FD8"/><stop offset="1" stop-color="#FF4FD8" stop-opacity="0"/></linearGradient></defs>
+<style>.run{animation:run 4.2s linear infinite}@keyframes run{from{stroke-dashoffset:140}to{stroke-dashoffset:-1280}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<path d="M0 20 H540 L556 20 L564 7 L574 33 L584 12 L590 20 L600 20 L606 26 L612 20 H1200" fill="none" stroke="url(#dl)" stroke-opacity=".45" stroke-width="1.4"/>
+<path d="M0 20 H540 L556 20 L564 7 L574 33 L584 12 L590 20 L600 20 L606 26 L612 20 H1200" fill="none" stroke="#00F5FF" stroke-width="2.4" stroke-dasharray="140 3000" class="run" filter="url(#softglow)"/>
+<rect x="547" y="17" width="47" height="3" fill="#00FF9D" opacity="0"><animate attributeName="opacity" values="0;0;.9;0;0" keyTimes="0;0.79;0.802;0.817;1" dur="2.96s" repeatCount="indefinite"/></rect>
+<rect x="194" y="24" width="48" height="3" fill="#00F5FF" opacity="0"><animate attributeName="opacity" values="0;0;.9;0;0" keyTimes="0;0.45;0.467;0.482;1" dur="5.68s" repeatCount="indefinite"/></rect>
+<rect x="539" y="17" width="22" height="3" fill="#00FF9D" opacity="0"><animate attributeName="opacity" values="0;0;.9;0;0" keyTimes="0;0.73;0.742;0.757;1" dur="4.15s" repeatCount="indefinite"/></rect>
+<rect x="873" y="24" width="50" height="3" fill="#00F5FF" opacity="0"><animate attributeName="opacity" values="0;0;.9;0;0" keyTimes="0;0.21;0.229;0.244;1" dur="3.31s" repeatCount="indefinite"/></rect>
+<rect x="858" y="24" width="57" height="3" fill="#00F5FF" opacity="0"><animate attributeName="opacity" values="0;0;.9;0;0" keyTimes="0;0.15;0.163;0.178;1" dur="4.85s" repeatCount="indefinite"/></rect>
+<rect x="147" y="24" width="29" height="3" fill="#00F5FF" opacity="0"><animate attributeName="opacity" values="0;0;.9;0;0" keyTimes="0;0.30;0.317;0.332;1" dur="5.38s" repeatCount="indefinite"/></rect>
+<rect x="596" y="16" width="8" height="8" fill="none" stroke="#FF4FD8" transform="rotate(45 600 20)"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></rect>
+</svg>
